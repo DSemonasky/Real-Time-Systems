@@ -15,9 +15,9 @@ Replace each placeholder before submitting.
 
 | Deliverable | Link |
 |---|---|
-| GitHub Pages | `REPLACE_WITH_GITHUB_PAGES_URL` |
-| Wokwi project | `REPLACE_WITH_WOKWI_URL` |
-| Demo video | `REPLACE_WITH_YOUTUBE_URL` |
+| GitHub Pages | https://wokwi.com/projects/468053318095737857 |
+| Wokwi project | https://wokwi.com/projects/468053318095737857 |
+| Demo video | https://youtu.be/MVwg9lGxHAM |
 
 ## 1. Project Overview
 
@@ -308,17 +308,7 @@ App 3 comparison mode:
 #define USE_DIRECT_NOTIFICATION 0
 ```
 
-## 15. Demo Video Plan
-
-| Time | Content |
-|---:|---|
-| 0:00–0:30 | Introduce the medical theme and define the system in one sentence |
-| 0:30–1:30 | Show normal operation and explain the live verification values |
-| 1:30–2:30 | Walk through the architecture and task table |
-| 2:30–3:30 | Inject the sensor-disconnect fault and explain degraded operation |
-| 3:30–4:00 | Explain what is simulated, what is measured, and what would scale to production |
-
-## 16. What Would Scale to Production
+## 15. What Would Scale to Production
 
 A production design would require:
 
@@ -333,35 +323,13 @@ A production design would require:
 - cybersecurity controls,
 - EMC, environmental, clinical, and regulatory validation.
 
-## 17. Final Reflection
+## 16. Final Reflection
 
 My public reflection is available in [`FINAL_REFLECTION.md`](FINAL_REFLECTION.md).
 
-## 18. AI Use Disclosure
+## 17. AI Use Disclosure
 
-See [`AI_USE.md`](AI_USE.md).
-
-## Repository Structure
-
-```text
-Semonasky-FINAL-RTS26Summer/
-├── README.md
-├── FINAL_REFLECTION.md
-├── TASK_TABLE.md
-├── HAZARD_ANALYSIS.md
-├── AI_USE.md
-├── index.html
-├── docs/
-│   ├── index.html
-│   └── architecture.svg
-├── evidence/
-├── main/
-│   ├── CMakeLists.txt
-│   └── main.c
-├── CMakeLists.txt
-├── diagram.json
-└── wokwi.toml
-```
+ChatGPT Usage: https://chatgpt.com/share/6a6d69dd-1a08-83ea-b171-b76f50df33d8
 
 ## Author
 
